@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f6f8; }
+.container { display: flex; gap: 20px; }
+.menu-section, .cart-section { background: white; padding: 20px; border-radius: 8px; flex: 1; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.card { border: 1px solid #ddd; padding: 10px; border-radius: 6px; text-align: center; }
+.card button { background-color: #28a745; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+.total { font-weight: bold; font-size: 1.2em; color: #333; }
